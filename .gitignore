@@ -1,0 +1,9 @@
+build/
+.py-build-cmake_cache/
+
+### clangd ###
+.cache/
+
+### CMake ###
+CMakeLists.txt.user
+CMakeCache.txt

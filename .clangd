@@ -1,0 +1,17 @@
+CompileFlags:
+  Add:
+    - -std=gnu++20
+    - --cuda-gpu-arch=sm_61
+    - -Wunused
+  Remove:
+    - --expt-relaxed-constexpr
+    - --default-stream
+    - --generate-code=*
+    - -forward-unknown-to-host-compiler
+    - -Xptxas=*
+    - -Xcompiler=*
+
+Diagnostics:
+  ClangTidy:
+    Add: [ bugprone-*, performance-* ]
+  UnusedIncludes: Strict
